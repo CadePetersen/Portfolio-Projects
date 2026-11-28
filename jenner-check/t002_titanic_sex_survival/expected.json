@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-11-28T12:17:16.315362Z",
+  "_captured_run_id": "r_0e0ac8f86e9b4112a8fbebfcc7cabf18",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.TITANIC has 60 observations and 3 variables.",
+    "NOTE: PROC FORMAT library=WORK",
+    "NOTE: PROC FREQ"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

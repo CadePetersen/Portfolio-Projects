@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_wine_corr_reg",
+  "source_file": "SAS Project III.sas",
+  "source_blob_sha": "748c10248a4dbe15dcc692788a6aa4b095dd85e5",
+  "source_commit": "b8c96749fe207f5e6320246f5b1a9ce9ebeadb98",
+  "notes": "White wine: PROC MEANS, PROC CORR and the PROC REG price model; 40 stand-in rows replace the downloaded CSV"
+}

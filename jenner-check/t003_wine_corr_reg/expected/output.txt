@@ -1,0 +1,81 @@
+                                                   The Jenner System             12:17 Saturday, November 28, 2026     1
+
+                                                  The MEANS Procedure
+
+                  Variable          N            Mean         Std Dev         Minimum         Maximum
+                  -----------------------------------------------------------------------------------
+                  fixedAcidity     40       7.1075000       1.0740261       5.1000000       9.0000000
+                  residualSugar    40       8.0475000       4.1513042       1.2000000      15.0000000
+                  pH               40       3.3435000       0.2367250       2.9000000       3.6700000
+                  Price            40      38.0152500       8.4433387      20.3000000      54.5600000
+                  -----------------------------------------------------------------------------------
+
+                                                   The Jenner System             12:17 Saturday, November 28, 2026     2
+
+                                                   The CORR Procedure
+
+                             4  With Variables:  fixedAcidity residualSugar pH       Price
+                             4       Variables:  fixedAcidity residualSugar pH       Price
+
+
+                                                   Simple Statistics
+
+                  Variable              N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                  fixedAcidity         40     7.10750     1.07403   284.30000     5.10000     9.00000
+                  residualSugar        40     8.04750     4.15130   321.90000     1.20000    15.00000
+                  pH                   40     3.34350     0.23672   133.74000     2.90000     3.67000
+                  Price                40    38.01525     8.44334        1521    20.30000    54.56000
+                  fixedAcidity         40     7.10750     1.07403   284.30000     5.10000     9.00000
+                  residualSugar        40     8.04750     4.15130   321.90000     1.20000    15.00000
+                  pH                   40     3.34350     0.23672   133.74000     2.90000     3.67000
+                  Price                40    38.01525     8.44334        1521    20.30000    54.56000
+
+
+                                        Pearson Correlation Coefficients, N = 40
+                                              Prob > |r| under H0: Rho=0
+
+                                        fixedAcidity  residualSugar            pH         Price
+
+                         fixedAcidity        1.00000       -0.07985       0.24738       0.25104
+                                                             0.6243        0.1238        0.1182
+
+                         residualSugar      -0.07985        1.00000       0.02936       0.57094
+                                              0.6243                       0.8573        0.0001
+
+                         pH                  0.24738        0.02936       1.00000       0.12326
+                                              0.1238         0.8573                      0.4486
+
+                         Price               0.25104        0.57094       0.12326       1.00000
+                                              0.1182         0.0001        0.4486
+                                                   The Jenner System             12:17 Saturday, November 28, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: Price                                                
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   3  1155.53318  385.17773      8.53    0.0002
+                          Error                  36  1624.77562   45.13266                    
+                          Corrected Total        39  2780.30880                               
+
+                               Root MSE             6.71808    R-Square            0.4156
+                               Dependent Mean      38.01525    Adj R-Sq            0.3669
+                               Coeff Var           17.67208
+
+                                                  Parameter Estimates                         
+
+                         Variable             DF  Estimate  Standard Error   t Value  Pr > |t|
+                         -------------  --------  --------  --------------  --------  --------
+                         Intercept             1   8.03839        15.74333      0.51    0.6128
+                         pH                    1   1.21667         4.69617      0.26    0.7971
+                         residualSugar         1   1.20628         0.26030      4.63    <.0001
+                         fixedAcidity          1   2.27947         1.03795      2.20    0.0346
+
