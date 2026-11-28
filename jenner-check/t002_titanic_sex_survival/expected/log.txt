@@ -1,0 +1,50 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* stand-in rows with the Survived and Sex columns the script reads */
+5          data work.Titanic;
+6          	length Sex $ 6;
+7          	input PassengerId Survived Sex $;
+8          	datalines;
+69         ;
+70         run;
+NOTE: DATA WORK.TITANIC
+
+NOTE: Processing inline DATALINES (60 lines)
+
+NOTE: The data set WORK.TITANIC has 60 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+71
+72         *proc format takes a numeric variable and makes it a character variable;
+73
+74         proc format;
+75         	value Ridefmt
+76         		0="died"
+77         		1="survived"
+78         		;
+79         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT Ridefmt defined (2 ranges).
+80
+81         proc freq data=Titanic;
+82         tables Survived;
+83         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+84
+85         proc freq data=Titanic;
+86         tables sex*Survived / chisq;
+87         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+88
+89         proc freq data=Titanic;
+90         tables sex*Survived / chisq;
+91         exact or;
+92         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-11-28T12:17:15.241197Z",
+  "_captured_run_id": "r_952d4c480ab146f8bb976559dae0ee7b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.SNACKS_SRC has 15 observations and 6 variables.",
+    "NOTE: The data set WORK.SNACKS has 15 observations and 6 variables.",
+    "NOTE: PROC PRINT data=WORK.SNACKS"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

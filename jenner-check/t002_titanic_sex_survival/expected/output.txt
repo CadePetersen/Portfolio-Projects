@@ -1,0 +1,119 @@
+                                                   The Jenner System             12:17 Saturday, November 28, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                           Survived    Frequency    Percent     Frequency      Percent
+                           -----------------------------------------------------------------
+                           0                  36     60.00           36        60.00
+                           1                  24     40.00           60       100.00
+                                                   The Jenner System             12:17 Saturday, November 28, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                Table of Sex by Survived
+
+                                          Sex       Survived
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                          female   |      1 |     14 |     15
+                                                   |   1.67 |  23.33 |  25.00
+                                                   |   6.67 |  93.33 |
+                                                   |   2.78 |  58.33 |
+                                          ---------+--------+--------+
+                                          male     |     35 |     10 |     45
+                                                   |  58.33 |  16.67 |  75.00
+                                                   |  77.78 |  22.22 |
+                                                   |  97.22 |  41.67 |
+                                          ---------+--------+--------+
+                                          Total          36       24       60
+                                                      60.00    40.00   100.00
+
+                                        Statistics for Table of Sex by Survived
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1     23.7037    <.0001
+                                 Likelihood Ratio Chi-Square    1     25.7399    <.0001
+                                 Continuity Adj. Chi-Square     1     20.8333    <.0001
+                                 Mantel-Haenszel Chi-Square     1     23.3086    <.0001
+                                 Phi Coefficient                      -0.6285
+                                 Contingency Coefficient               0.5322
+                                 Cramer's V                           -0.6285
+
+                                 Fisher's Exact Test
+                                 ----------------------------------
+                                 Cell (1,1) Frequency (F)                            1
+                                 Left-sided Pr <= F                             <.0001
+                                 Right-sided Pr >= F                            1.0000
+
+                                 Table Probability (P)                          <.0001
+                                 Two-sided Pr <= P                              <.0001
+
+                                                    Sample Size = 60
+
+                                                   The Jenner System             12:17 Saturday, November 28, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                Table of Sex by Survived
+
+                                          Sex       Survived
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                          female   |      1 |     14 |     15
+                                                   |   1.67 |  23.33 |  25.00
+                                                   |   6.67 |  93.33 |
+                                                   |   2.78 |  58.33 |
+                                          ---------+--------+--------+
+                                          male     |     35 |     10 |     45
+                                                   |  58.33 |  16.67 |  75.00
+                                                   |  77.78 |  22.22 |
+                                                   |  97.22 |  41.67 |
+                                          ---------+--------+--------+
+                                          Total          36       24       60
+                                                      60.00    40.00   100.00
+
+                                        Statistics for Table of Sex by Survived
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1     23.7037    <.0001
+                                 Likelihood Ratio Chi-Square    1     25.7399    <.0001
+                                 Continuity Adj. Chi-Square     1     20.8333    <.0001
+                                 Mantel-Haenszel Chi-Square     1     23.3086    <.0001
+                                 Phi Coefficient                      -0.6285
+                                 Contingency Coefficient               0.5322
+                                 Cramer's V                           -0.6285
+
+                                 Fisher's Exact Test
+                                 ----------------------------------
+                                 Cell (1,1) Frequency (F)                            1
+                                 Left-sided Pr <= F                             <.0001
+                                 Right-sided Pr >= F                            1.0000
+
+                                 Table Probability (P)                          <.0001
+                                 Two-sided Pr <= P                              <.0001
+
+                                                       Odds Ratio
+
+                                      Odds Ratio                           0.0204
+
+                                      Asymptotic Conf Limits
+                                      95% Lower Conf Limit                 0.0024
+                                      95% Upper Conf Limit                 0.1747
+
+                                      Exact Conf Limits
+                                      95% Lower Conf Limit                 0.0005
+                                      95% Upper Conf Limit                 0.1756
+
+                                                    Sample Size = 60
+

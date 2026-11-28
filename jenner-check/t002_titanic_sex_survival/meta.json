@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_titanic_sex_survival",
+  "source_file": "SAS Project II.sas",
+  "source_blob_sha": "e76daba363d4c859fc3df822e2bb36c89ded2bc8",
+  "source_commit": "b8c96749fe207f5e6320246f5b1a9ce9ebeadb98",
+  "notes": "Titanic survival by sex: PROC FORMAT and the three PROC FREQ steps (table, chi-square, exact odds ratio); 60 stand-in passenger rows replace the downloaded file"
+}

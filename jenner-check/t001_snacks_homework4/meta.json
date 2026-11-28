@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_snacks_homework4",
+  "source_file": "SAS Project I.sas",
+  "source_blob_sha": "77cc6f2501ae92d8a04524666f455dcb38d32323",
+  "source_commit": "b8c96749fe207f5e6320246f5b1a9ce9ebeadb98",
+  "notes": "Homework 4: sorts, ranks and prints the snacks table; the two PROC MEANS steps that do not run were left out; stand-in snacks rows replace the SASHELP table"
+}
